@@ -1,5 +1,4 @@
--- Voz de cada usuario. Una voz por persona, relacionada con su pez.
--- La foto de perfil vive en la tabla users; acá se guardan la frase y el color.
+-- Frase ingresada por c/ usuario. Una voz por persona, relacionada con su pez.
 
 CREATE TABLE IF NOT EXISTS voces
 (

@@ -1,6 +1,5 @@
 /**
- * Paleta provisoria para los peces.
- * Más adelante se puede ajustar sin tocar el resto del código.
+ * Paleta de colores disponible para los peces.
  */
 module.exports = [
   { nombre: 'Coral', hex: '#FF6B57' },

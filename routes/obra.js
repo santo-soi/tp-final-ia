@@ -21,10 +21,6 @@ router.get('/', (req, res, next) => {
     res.render('obra', { pageTitle: 'La obra', usuariosObra });
 });
 
-router.get('/data', (req, res, next) => {
-    const data = db.getSketchData();
-    res.set('Cache-Control', 'no-store');
-    res.json(data);
-});
+
 
 module.exports = router;
