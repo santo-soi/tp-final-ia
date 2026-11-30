@@ -130,4 +130,4 @@ tailwind.config.js
 
 ## Rama de trabajo
 
-Fuimos trabajando en distintas ramas sin un criterio específico para, a medido que avanzabamos, juntar los cambios en main.
+Fuimos trabajando en distintas ramas sin un criterio específico para, a medida que avanzabamos, juntar los cambios en main.
